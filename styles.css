@@ -1,0 +1,45 @@
+#wrap {
+    text-align: center;
+    background-color: rgb(223, 181, 103);
+    padding: 10px;
+    margin-left: 200px;
+    margin-right: 200px;
+    font-family: Arial, Helvetica;
+}
+
+.png {
+    width: 50px;
+    height: auto;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+}
+
+.text h6 {
+    margin: 0;
+    padding: 0;
+    font-size: 13px;
+}
+
+#songlink {
+    position: sticky;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 6px;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    max-width: 280px;
+    font-family: Arial, Helvetica;
+    margin-right: 0;
+    gap: 10px;
+}
+
+.text a {
+    color: blue;
+    text-decoration: underline;
+    font-weight: 700;
+}
